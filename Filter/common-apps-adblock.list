@@ -4,6 +4,8 @@
 #!date=2026-11-28
 
 host, kad.gotokeep.com, reject
+host, apm.gotokeep.com, reject
+host, hc-ssp.sm.cn, reject
 host, dns.jd.com, reject
 host-suffix, bdsp.x.jd.com, reject
 host-suffix, keplerapi.jd.com, reject
