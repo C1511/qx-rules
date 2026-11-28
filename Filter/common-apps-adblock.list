@@ -1,0 +1,15 @@
+#!name=常用App去开屏-分流
+#!desc=Keep/美团/京东/淘宝/哈啰/萤石云/滴滴/高德/朴朴/微信小程序低风险域名拦截
+#!author=chan
+#!date=2026-11-28
+
+host, kad.gotokeep.com, reject
+host, dns.jd.com, reject
+host-suffix, bdsp.x.jd.com, reject
+host-suffix, keplerapi.jd.com, reject
+host-suffix, ad.3.cn, reject
+host-suffix, mads.meituan.com, reject
+host-suffix, ad.e.waimai.sankuai.com, reject
+host-suffix, optimus-ads.amap.com, reject
+host, tunion-api.m.taobao.com, reject
+host-suffix, dsp.simba.taobao.com, reject
