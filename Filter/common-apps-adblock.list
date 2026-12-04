@@ -15,3 +15,5 @@ host-suffix, ad.e.waimai.sankuai.com, reject
 host-suffix, optimus-ads.amap.com, reject
 host, tunion-api.m.taobao.com, reject
 host-suffix, dsp.simba.taobao.com, reject
+host, ad-material.ys7.com, reject
+host, qh-material.taobao.com, reject
